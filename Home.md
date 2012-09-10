@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+Различная документация
