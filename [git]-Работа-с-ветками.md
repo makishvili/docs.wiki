@@ -1,4 +1,4 @@
-### Отправить локальную ветку в удалённый репозиторий (связь между ними не создаётся):
+Отправить локальную ветку в удалённый репозиторий (связь между ними не создаётся):
 ```
 git push origin feature
 ```
@@ -46,11 +46,12 @@ git branch -M new_name (-M позволяет проигнорировать, ч
 ```
 git branch -m current_name new_name
 ```
-# Вытаскиваем основную ветку разработки
+
+Вытаскиваем основную ветку разработки
 ```
 git checkout --track origin/devel
 ```
-# Добавление сабмодуля в проект (rsajob/limb.git)
+Добавление сабмодуля в проект (rsajob/limb.git)
 ```
 git submodule add git@github.com:rsajob/limb.git lib/limb
 ```
@@ -84,7 +85,7 @@ git://github.com/rsajob/limb.git
 git config submodule.lib/limb.url git://github.com/rsajob/limb.git
 ```
 
-#удалить файл из индекса, оставив его при этом в вашем рабочем каталоге.
+удалить файл из индекса, оставив его при этом в вашем рабочем каталоге.
 ```
 git rm --casced fole_or_dir
 ```
