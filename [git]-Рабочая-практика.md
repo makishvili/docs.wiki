@@ -23,6 +23,6 @@ git reset --soft <id_коммита>
 git ci
 ```
 
-
+Остальное тут http://www.opennet.ru/base/dev/git_edit_history.txt.html
 
 
