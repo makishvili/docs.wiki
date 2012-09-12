@@ -1,4 +1,20 @@
-.gitconfig
+## Редактор для git
+чтобы редактор фара заработал надо путь к фару добавить в PATH, старый фар грохнуть (или перенести). Ещё добавить переменную окружения
+```
+GIT_EDITOR=far -e
+```
+
+редактор vim
+```
+git config --global core.editor "'C:/Program Files/Git/share/vim/vim73/vim.exe' --nofork '%*'"
+```
+
+Far
+```
+git config --global core.editor "'C:/Program Files/Far Manager/Far.exe -e' --nofork '%*'"
+```
+
+## .gitconfig
 ```ini
 [core]
 	symlinks = false
