@@ -1,5 +1,29 @@
 .gitconfig
 ```ini
+[core]
+	symlinks = false
+	autocrlf = true
+	quotepath = false
+	pager = cat
+	editor = Far.exe -e
+[color]
+	diff = auto
+	status = auto
+	branch = auto
+	interactive = true
+[pack]
+	packSizeLimit = 2g
+[help]
+	format = html
+[http]
+	sslCAinfo = /bin/curl-ca-bundle.crt
+[sendemail]
+	smtpserver = /bin/msmtp.exe
+
+[diff "astextplain"]
+	textconv = astextplain
+[rebase]
+	autosquash = true
 [alias]
 	l = log --reverse --pretty=%h%x20%s
 	m = checkout master
