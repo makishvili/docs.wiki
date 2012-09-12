@@ -11,6 +11,6 @@
 
 #### Мои маркосы:
 Макрос конвертирует файл под курсором в кодировку UTF-8
-...
+```
 Shell - CtrlAltU - F4 CtrlA ShiftDel ShiftF8 6 ShiftIns Esc Enter
-...
+```
