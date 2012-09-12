@@ -1,5 +1,5 @@
 .gitconfig
-```
+```ini
 [alias]
 	l = log --reverse --pretty=%h%x20%s
 	m = checkout master
