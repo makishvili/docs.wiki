@@ -13,5 +13,7 @@
 ### Midnight Commander
 * [Шпоргалка по Midnight Commander](https://github.com/rsajob/docs/wiki/Шпоргалка-по-Midnight-Commander)
 
+### Вопрос-ответ
+* [Как уделать сервис в Windows?](https://github.com/rsajob/docs/wiki/Как-уделать-сервис-в-Windows%3F)
 
 
