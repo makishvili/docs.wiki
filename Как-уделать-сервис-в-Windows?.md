@@ -1,0 +1,1 @@
+sc delete <service_name>
