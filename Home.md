@@ -13,7 +13,11 @@
 ### Midnight Commander
 * [Шпоргалка по Midnight Commander](https://github.com/rsajob/docs/wiki/Шпоргалка-по-Midnight-Commander)
 
+### Cron
+* [Работа с Cron](https://github.com/rsajob/docs/wiki/%5Bcron%5D-Работа-с-Cron)
+
 ### Вопрос-ответ
 * [Как уделать сервис в Windows?](https://github.com/rsajob/docs/wiki/Как-уделать-сервис-в-Windows%3F)
+
 
 
