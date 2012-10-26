@@ -12,6 +12,10 @@ crontab -e
 ```
 */5 * * * * root cd php /var/www/htdocs/;php index.php > /dev/null 2>&1
 ```
+каждые 10 минут
+```
+*/10 * * * * cd /home/fantom/gizma.ws/htdocs/user/rc/ && php -q /home/fantom/gizma.ws/htdocs/user/rc/cleandb.php
+```
 
 
 # Перезапустить от рута
