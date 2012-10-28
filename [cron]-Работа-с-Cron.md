@@ -1,5 +1,5 @@
 Редактирование таблицы crontab:
-```
+```bash
 crontab -e
 ```
 запуск каждый день в 03:00
@@ -15,11 +15,11 @@ crontab -e
 */10 * * * * cd /home/fantom/gizma.ws/htdocs/user/rc/ && php -q /home/fantom/gizma.ws/htdocs/user/rc/cleandb.php
 ```
 Перезапустить от рута
-```
+```bash
 /etc/init.d/crond restart
 ```
 
 По мимо `cron` есть ещё комманда `at` которая позволяет заплпнировать комманду на выполнение один раз
-```
+```bash
 touch 1.txt | at 10:00
 ```
