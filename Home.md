@@ -15,6 +15,6 @@
 * [Настройка Mysql](https://github.com/rsajob/docs/wiki/Настройка-Mysql)
 * [Работа с Cron](https://github.com/rsajob/docs/wiki/%5Bcron%5D-Работа-с-Cron)
 * [Шпоргалка по Midnight Commander](https://github.com/rsajob/docs/wiki/Шпоргалка-по-Midnight-Commander)
-
+* [Удалить много файлов (чиститькэш)](https://github.com/rsajob/docs/wiki/Удалить-много-файлов-(чистить-кэш))
 
 
