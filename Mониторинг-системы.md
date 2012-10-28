@@ -50,3 +50,28 @@ kill -9 PID
 ```
 
 Подробнее [тут](http://h30565.www3.hp.com/t5/Feature-Articles/16-Linux-Server-Monitoring-Commands-You-Really-Need-To-Know/ba-p/1936)
+
+Ребут основных процессов
+```
+/etc/init.d/nginx restart
+/etc/init.d/php-fpm restart
+/etc/init.d/mysqld restart
+```
+
+```
+# Перезапуск всех интерфейсов (или):
+service network restart 
+/etc/init.d/network restart
+
+# Проверка конфигурации интерфейса:
+ifconfig 
+#или 
+ip a
+``` 
+
+Перезапуск системы
+```
+# Выключение/перезагрузка (the -h option halts the machine, and the -r option reboots)
+/sbin/shutdown -h now
+/sbin/shutdown -r now
+```
