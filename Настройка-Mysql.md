@@ -31,3 +31,5 @@ grep 'Too many connections' /var/log/mysqld.log | more
 ```
 find . -name 'my*.cnf'
 ```
+
+тонкая настройка [ссылка](http://awesome-design.com/stati/mysql/nastrojka-mysql-pod-linux.html)
