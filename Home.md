@@ -18,7 +18,7 @@
 * [Как уделать сервис в Windows?](https://github.com/rsajob/docs/wiki/Как-уделать-сервис-в-Windows%3F)
 
 ### Администрирование
-* [Настройка-Mysql?](https://github.com/rsajob/docs/wiki/Настройка-Mysql)
+* [Настройка Mysql](https://github.com/rsajob/docs/wiki/Настройка-Mysql)
 * [Работа с Cron](https://github.com/rsajob/docs/wiki/%5Bcron%5D-Работа-с-Cron)
 
 
