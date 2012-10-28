@@ -15,3 +15,22 @@ iostat -x 5
 top
 ```
 
+Вывести процессы nginx
+```
+ps ax -o pid,ppid,user,%cpu,vsz,wchan,command | egrep '(nginx|PID)'
+ps aux | grep yum
+```
+
+Убиваем процеес по PID:
+```
+kill PID
+```
+или если не убивается то 
+```
+kill -9 PID
+```
+Просмотр сети
+```
+/usr/sbin/tcpdump -n -s 2048 -w - port 80 | strings | egrep -i "^(get|host)"
+```
+
