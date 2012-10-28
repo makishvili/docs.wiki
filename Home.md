@@ -16,5 +16,6 @@
 * [Работа с Cron](https://github.com/rsajob/docs/wiki/%5Bcron%5D-Работа-с-Cron)
 * [Шпоргалка по Midnight Commander](https://github.com/rsajob/docs/wiki/Шпоргалка-по-Midnight-Commander)
 * [Удалить много файлов (чистить кэш)](https://github.com/rsajob/docs/wiki/Удалить-много-файлов---чистить-кэш)
+* [Mониторинг-системы (CentOS)](https://github.com/rsajob/docs/wiki/Mониторинг-системы)
 
 
