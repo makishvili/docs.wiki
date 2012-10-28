@@ -3,34 +3,34 @@
 cat /proc/cpuinfo
 ```
 Состояние оперативной памяти
-```
+```bash
 free
 ```
 Состояние дисков (+ загрузка проца)
-```
+```bash
 iostat -x 5
 ```
 Список процессов
-```
+```bash
 top
 ```
 
 Вывести процессы nginx
 ```bash
-ps ax -o pid,ppid,user,%cpu,vsz,wchan,command | egrep '(nginx|PID)'
+# ps ax -o pid,ppid,user,%cpu,vsz,wchan,command | egrep '(nginx|PID)'
 ps aux | grep yum
 ```
 
 Убиваем процеес по PID:
-```
+```bash
 kill PID
 ```
 или если не убивается то 
-```
+```bash
 kill -9 PID
 ```
 Просмотр сети
-```
+```bash
 /usr/sbin/tcpdump -n -s 2048 -w - port 80 | strings | egrep -i "^(get|host)"
 ```
 
