@@ -1,3 +1,8 @@
+Рестарт сервера
+```
+/etc/init.d/mysqld restart
+```
+
 Kонфиг по умолчанию
 ```
 vi /etc/my.cnf
