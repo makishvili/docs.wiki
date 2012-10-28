@@ -16,7 +16,7 @@ top
 ```
 
 Вывести процессы nginx
-```
+```bash
 ps ax -o pid,ppid,user,%cpu,vsz,wchan,command | egrep '(nginx|PID)'
 ps aux | grep yum
 ```
