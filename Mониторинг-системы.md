@@ -9,6 +9,11 @@ free -m
 ```
 По трактовке комманды free [тут](http://markelov.blogspot.com/2009/01/binfree.html)
 
+Сколько места на дисках
+```bash
+df -h
+```
+
 Состояние дисков и загрузки процессора
 ```bash
 iostat -x 5
