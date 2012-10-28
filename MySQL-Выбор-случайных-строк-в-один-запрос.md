@@ -8,7 +8,7 @@ SELECT t.pk_id FROM test as t,
 (SELECT ROUND((SELECT MAX(pk_id) FROM test) *rand()) as rnd 
 FROM test LIMIT 1) tmp
 WHERE t.pk_id = rnd
-``
+```
 Среднее время выполнения — 0.001 секунды
 
 Получение 100 строк: 
