@@ -4,13 +4,14 @@ cat /proc/cpuinfo
 ```
 Состояние оперативной памяти
 ```bash
-free -m
 # -m показывать в Mb
+free -m
 ```
 По трактовке комманды free [тут](http://markelov.blogspot.com/2009/01/binfree.html)
 
 Сколько места на дисках
 ```bash
+# -h - вывод в человеко читаемом виде
 df -h
 ```
 
