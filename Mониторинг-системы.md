@@ -4,8 +4,11 @@ cat /proc/cpuinfo
 ```
 Состояние оперативной памяти
 ```bash
-free
+free -m
+# -m показывать в Mb
 ```
+По трактовке комманды free [тут](http://markelov.blogspot.com/2009/01/binfree.html)
+
 Состояние дисков и загрузки процессора
 ```bash
 iostat -x 5
