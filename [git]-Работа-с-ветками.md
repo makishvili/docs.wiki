@@ -50,5 +50,25 @@ git add .
 ```
 ##### Удалить файл из индекса, оставив его при этом в вашем рабочем каталоге.
 ```
-git rm --casced file_or_dir
+git rm --cached file_or_dir
 ```
+
+## Работа с удалёнными репозиоториями
+##### Просмотр удалённых репозиториев
+```
+git remote -v
+git remote show origin
+```
+##### Добавление
+```
+git remote add origin git://github.com/paulboone/ticgit.git
+```
+##### Переименовать
+```
+git remote rename origin neworigin
+```
+##### Удалить
+```
+git remote rm origin
+```
+
