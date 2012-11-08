@@ -85,6 +85,11 @@ git branch -m current_name new_name
 ```
 git add .
 ```
+##### Добавить всё в индекс (даже deleted)
+```
+git add -u
+```
+
 ##### Удалить файл из индекса, оставив его при этом в вашем рабочем каталоге.
 ```
 git rm --cached file_or_dir
