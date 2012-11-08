@@ -58,7 +58,9 @@ git remote prune origin
 ```
 git remote set-head origin -d
 ```
+
 Комманда для возврата на место `remotes/origin/HEAD`
+
 ```
 git remote set-head origin -a
 ```
