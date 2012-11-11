@@ -17,6 +17,10 @@
 * [Шпоргалка по Midnight Commander](https://github.com/rsajob/docs/wiki/Шпоргалка-по-Midnight-Commander)
 * [Удалить много файлов (чистить кэш)](https://github.com/rsajob/docs/wiki/Удалить-много-файлов---чистить-кэш)
 * [Mониторинг-системы (CentOS)](https://github.com/rsajob/docs/wiki/Mониторинг-системы)
+* [Дата и время - автообновление](https://github.com/rsajob/docs/wiki/%5BCentOS%5D-Дата-и-время---автообновление)
 
 ### MySQL
 * [MySQL Выбор случайных строк в один запрос](https://github.com/rsajob/docs/wiki/MySQL-Выбор-случайных-строк-в-один-запрос)
+
+### PHP
+* [Работа с временными зонами в PHP](http://habrahabr.ru/post/19838/)
