@@ -49,7 +49,7 @@ Host myname.github.com
     IdentityFile ~/.ssh/id_rsa.myname
 ```
 Надо выставить права:
-``
+```
 chmod 600 ~/.ssh/config
 ```
 
@@ -57,6 +57,7 @@ chmod 600 ~/.ssh/config
 ```
 git remote add origin ssh://git@myname.github.com:myname/repo.git
 ```
+
 Или меняем URL существующего:
 ```
 git remote set-url origin git@myname.github.com:myname/repo.git
