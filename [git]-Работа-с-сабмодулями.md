@@ -35,6 +35,7 @@ git submodule update --init
 Заемнить ссылку на сабмодуль можно так:
 
 Способ 1: 
+
 В файле `.gitmodules` найти и заменить `url = git@github.com:rsajob/limb.git` на `url = git://github.com/rsajob/limb.git`, а затем выполнить комманду:
 ```
 git submodule sync
