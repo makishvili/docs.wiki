@@ -21,6 +21,7 @@
 
 ### MySQL
 * [MySQL Выбор случайных строк в один запрос](https://github.com/rsajob/docs/wiki/MySQL-Выбор-случайных-строк-в-один-запрос)
+* (Шпоргалка по MySQL)[https://github.com/rsajob/docs/wiki/Шпоргалка-по-MySQL]
 
 ### PHP
 * [Работа с временными зонами в PHP](http://habrahabr.ru/post/19838/)
