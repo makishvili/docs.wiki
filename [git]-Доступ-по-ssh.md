@@ -63,6 +63,7 @@ git remote add origin ssh://git@myname.github.com:myname/repo.git
 git remote set-url origin git@myname.github.com:myname/repo.git
 ```
 
+Мега [статья на Хабре](http://habrahabr.ru/post/122445/) про ssh
 Также об этом можно почитать [тут](http://www.springloops.com/blog/git-config-for-mutiply-ssh-keys/)
 
 Ещё полезно знать
