@@ -83,3 +83,5 @@ extension=php_mongo-1.3.0RC2-5.3-vc9.dll
     var_dump($users);
 ?>
 ```
+
+Другие примеры можно посмотреть [тут](http://vredniy.ru/2011/08/mongodb-php/)
