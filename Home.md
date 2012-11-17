@@ -11,6 +11,9 @@
 * [Как уделать сервис в Windows?](https://github.com/rsajob/docs/wiki/Как-уделать-сервис-в-Windows%3F)
 * [Работа с макросами в Far](https://github.com/rsajob/docs/wiki/%5BFar%5D-Работа-с-макросами)
 
+### Настройка рабочего окружения под Windows
+* [Установка PHP 5 на Windows](https://github.com/rsajob/docs/wiki/Установка-PHP-5-на-Windows)
+
 ### Администрирование
 * [Настройка Mysql](https://github.com/rsajob/docs/wiki/Настройка-Mysql)
 * [Работа с Cron](https://github.com/rsajob/docs/wiki/%5Bcron%5D-Работа-с-Cron)
