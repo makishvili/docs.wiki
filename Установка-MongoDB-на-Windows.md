@@ -1,4 +1,4 @@
-Установка MongoDB
+Установка сервера MongoDB
 ------------------------
 1. Скачиваем архив mongodb с [сайта](http://www.mongodb.org/downloads).
 2. Распаковываем, например в папку D:\Work\tools\mongodb
@@ -14,7 +14,7 @@ cd D:\Work\tools\mongodb
 bin\mongod.exe —dbpath=D:\Work\tools\mongodb\db\
 ```
 
-Запуск как сервис Windows
+Запуск сервера MogoDB как сервис Windows
 -----------------------
 Для этого нам понадобится обёртка winsw, она позволяет запускать любое консольное приложение Windows как сервис.
 [Официальный сайт winsw](http://kenai.com/projects/winsw/pages/Home)
@@ -59,9 +59,7 @@ To uninstall a service, run myapp.exe uninstall
 ```
 Доп инфа [тут] (http://kenai.com/projects/winsw/pages/Home)
 
-
-
-Установка расширения для PHP
+Установка расширения php_mongo
 ------------------------
 Версия драйвера php для mongo, который вам нужен, зависит от версии компилятора, которым собран php.
 Узнать версию компилятора можно, посмотрев вывод `phpinfo()`. Если в строке `Compliler` запись типа `MSVC9 (Visual C++ 2008)`, то и драйвер вам нужен собранный `VC9`, поэтому идём на [github.com/mongodb](https://github.com/mongodb/mongo-php-driver/downloads) и выбираем нужный драйвер, у меня [php_mongo-1.3.0RC2.zip](https://github.com/downloads/mongodb/mongo-php-driver/php_mongo-1.3.0RC2.zip)
