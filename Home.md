@@ -12,9 +12,9 @@
 * [Работа с макросами в Far](https://github.com/rsajob/docs/wiki/%5BFar%5D-Работа-с-макросами)
 
 ### Настройка рабочего окружения под Windows
-* [Установка PHP 5 на Windows](https://github.com/rsajob/docs/wiki/Установка-PHP-5-на-Windows)
-* [Memcached и PHP 5 для Windows](https://github.com/rsajob/docs/wiki/Memcached-и-PHP-5-для-Windows)
 * [Установка nginx на Windows](https://github.com/rsajob/docs/wiki/Установка-nginx-на-Windows)
+* [Установка PHP 5 на Windows](https://github.com/rsajob/docs/wiki/Установка-PHP-5-на-Windows)
+* [Установка Memcached на Windows](https://github.com/rsajob/docs/wiki/Memcached-и-PHP-5-для-Windows)
 
 ### Администрирование
 * [Настройка Mysql](https://github.com/rsajob/docs/wiki/Настройка-Mysql)
