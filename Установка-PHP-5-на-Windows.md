@@ -28,30 +28,9 @@ track_errors = On
 html_errors = On
 date.timezone = "Europe/Moscow
 ```
-Установка PEAR
-=============================================================
-- запускаем `go-pear.bat`
-- выбираем `local`
-- подтверждаем `yes` `Enter`
-- затем всё `Enter... Enter...`
-- проверяем, запускаем pear в коммандной строке
-- если выдаёт сообщение 
-```
-PHP_PEAR_PHP_BIN is not set correctly.
-```
-то меняем в файле pear.bat строку 
-```
-IF "%PHP_PEAR_PHP_BIN%"=="" SET "PHP_PEAR_PHP_BIN=.\php.exe"
-```
-на 
-```  
-IF "%PHP_PEAR_PHP_BIN%"=="" SET "PHP_PEAR_PHP_BIN=D:\Work\tools\web\php_5.3.10\php.exe"
-```
-- проверяем вызов `pear` (из каталога не где установлен php)
-- если всёравно какието ошибки то читаем [доку](http://fkn.ktu10.com/?q=node/462) или ищем в инете решение
 
-Запуск `php-cgi` сервера как сервис Windows
-============================
+Запуск сервера `php-cgi` как сервис Windows
+------------------------------------------
 Для этого нам понадобится обёртка winsw, она позволяет запускать любое консольное приложение Windows как сервис.
 [Официальный сайт winsw](http://kenai.com/projects/winsw/pages/Home)
 
@@ -98,35 +77,8 @@ To uninstall a service, run myapp.exe uninstall
 ```
 Доп инфа [тут] (http://kenai.com/projects/winsw/pages/Home)
 
-Установка PHPUnit:
-============================
-```
-pear update-channels
-pear upgrade pear
-pear channel-discover pear.phpunit.de
-pear channel-discover components.ez.no
-pear channel-discover pear.symfony-project.com
-```
-
-Подсказка: 
------------------------
-Если при `pear channel-discover` будут ошибка 
-```
-  PEAR_Config::writeConfigFile fopen('C:\Windows\pear.ini','w') failed (fopen(C:\Windows\pear.ini): failed to open stream: Permission denied)
-```
-то запустить комманду от имени администратора
-```
-pear install phpunit/PHPUnit
-```
-
-Должна установится PHPUnit версия `3.6.10` или выше. Версии PHPUnit 1 и 2 не катят, они хотят ставится до обновления pear (pear upgrade pear). 
-
-Установка xDebug
-============================
-Установка через `pecl install xdebug` не работает, поэтому нужно устанавливать в рчную. Заходим на http://xdebug.org/find-binary.php, копируем вывод phpinfo (`php -i >>phpinfo.txt`) в поле ввода на странице и покажет какой бинарник скачать, куда его положить и что добавить в php.ini
-
-Подсказка по PhpStorm: 
-------------------------
-Если отладка в сред PhpStorm при помощи `xdebug` не работает, то попробовать поменять в настройках PHP->Debug порт с 9000 на 9001, т.к. порт 9000 может быть занят (у меня например занят php-cgi)
-
-Руководство по [xDebug](http://www.ibm.com/developerworks/ru/library/os-php-xdebug/index.html#configuring)
+Дополнения
+---------------
+Установка [PEAR](https://github.com/rsajob/docs/wiki/Установка-PEAR)
+Установка [PHPUnit](https://github.com/rsajob/docs/wiki/Установка-PHPUnit)
+Установка [xDebug](https://github.com/rsajob/docs/wiki/Установка-xDebug)
