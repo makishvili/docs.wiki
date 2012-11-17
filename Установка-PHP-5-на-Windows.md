@@ -79,6 +79,8 @@ To uninstall a service, run myapp.exe uninstall
 
 Дополнения
 ---------------
-Установка [PEAR](https://github.com/rsajob/docs/wiki/Установка-PEAR)
-Установка [PHPUnit](https://github.com/rsajob/docs/wiki/Установка-PHPUnit)
-Установка [xDebug](https://github.com/rsajob/docs/wiki/Установка-xDebug)
+* Установка [PEAR](https://github.com/rsajob/docs/wiki/Установка-PEAR)
+* Установка [PHPUnit](https://github.com/rsajob/docs/wiki/Установка-PHPUnit)
+* Установка [xDebug](https://github.com/rsajob/docs/wiki/Установка-xDebug)
+* Установка [Memcached](https://github.com/rsajob/docs/wiki/Memcached-и-PHP-5-для-Windows)
+* Установка [MongoDB](https://github.com/rsajob/docs/wiki/Установка-MongoDB-на-Windows)
