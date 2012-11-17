@@ -72,3 +72,14 @@ To uninstall a service, run myapp.exe uninstall
 extension=php_mongo-1.3.0RC2-5.3-vc9.dll
 ```
 Перезапускаем php и смотрим `phpinfo()`, там должен появится раздел `mongo`
+
+Пример испротзования в PHP
+```php
+<?php
+    $mongo = new Mongo('localhost');
+    $database = $mongo -> test;     
+    $database -> users -> insert(array('name' => 'Dzhons', 'age'=> '24'));
+    $users = $database->users->findOne();
+    var_dump($users);
+?>
+```
