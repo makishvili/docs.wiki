@@ -14,8 +14,11 @@
 ### Настройка PHP и рабочего окружения
 * [Установка nginx на Windows](https://github.com/rsajob/docs/wiki/Установка-nginx-на-Windows)
 * [Установка PHP 5 на Windows](https://github.com/rsajob/docs/wiki/Установка-PHP-5-на-Windows)
-* [Установка Memcached на Windows](https://github.com/rsajob/docs/wiki/Memcached-и-PHP-5-для-Windows)
-* [Установка MongoDB на Windows](https://github.com/rsajob/docs/wiki/Установка-MongoDB-на-Windows)
+ * Установка [PEAR](https://github.com/rsajob/docs/wiki/Установка-PEAR)
+ * Установка [PHPUnit](https://github.com/rsajob/docs/wiki/Установка-PHPUnit)
+ * Установка [xDebug](https://github.com/rsajob/docs/wiki/Установка-xDebug)
+ * Установка [Memcached](https://github.com/rsajob/docs/wiki/Memcached-и-PHP-5-для-Windows)
+ * Установка [MongoDB](https://github.com/rsajob/docs/wiki/Установка-MongoDB-на-Windows)
 * [Полезно знать по конфигураии nginx](https://github.com/rsajob/docs/wiki/Полезно-знать-по-конфигураии-nginx)
 
 ### Администрирование
