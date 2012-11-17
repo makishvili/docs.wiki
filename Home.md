@@ -14,6 +14,7 @@
 ### Настройка рабочего окружения под Windows
 * [Установка PHP 5 на Windows](https://github.com/rsajob/docs/wiki/Установка-PHP-5-на-Windows)
 * [Memcached и PHP 5 для Windows](https://github.com/rsajob/docs/wiki/Memcached-и-PHP-5-для-Windows)
+* [Установка nginx на Windows](https://github.com/rsajob/docs/wiki/Установка-nginx-на-Windows)
 
 ### Администрирование
 * [Настройка Mysql](https://github.com/rsajob/docs/wiki/Настройка-Mysql)
