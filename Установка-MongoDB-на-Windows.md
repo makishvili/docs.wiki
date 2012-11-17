@@ -71,4 +71,4 @@ To uninstall a service, run myapp.exe uninstall
 [PHP_MONGO]
 extension=php_mongo-1.3.0RC2-5.3-vc9.dll
 ```
-Смотрим `phpinfo()`, там должен появится раздел `mongo`
+Перезапускаем php и смотрим `phpinfo()`, там должен появится раздел `mongo`
