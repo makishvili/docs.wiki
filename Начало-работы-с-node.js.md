@@ -58,3 +58,4 @@ netstat -tnlp | grep node
 
 * [Запуск нескольких node.js сайтов на одном сервере](http://habrahabr.ru/post/139433/)
 * [Node.js для начинающих](http://www.nodebeginner.ru/#server-side-javascript)
+* [Миллион одновременных соединений на Node.js](http://habrahabr.ru/post/123154/)
