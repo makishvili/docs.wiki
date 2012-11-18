@@ -53,6 +53,8 @@ netstat -anp | grep "LISTEN "
 netstat -tnlp | grep node
 ```
 
+Дальше надо читать [Установка node.js на VPS](http://habrahabr.ru/post/153059/)
+
 
 #### Дальше читаю 
 
