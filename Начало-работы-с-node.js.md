@@ -21,5 +21,5 @@ console.log('Server running at http://127.0.0.1:8124/');
 ```
 node example.js
 ```
-Открыть браузер `http://127.0.0.1:8124/`, должно появится `Hello World`
+Открыть браузер http://127.0.0.1:8124/, должно появится `Hello World`
 
