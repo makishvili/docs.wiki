@@ -1,5 +1,3 @@
-Установка сервера MongoDB на CentOS - Это хорошо описана на официальном [сайте](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/)
-
 Установка сервера MongoDB на Windows
 ------------------------
 1. Скачиваем архив mongodb с [сайта](http://www.mongodb.org/downloads).
@@ -87,3 +85,7 @@ extension=php_mongo-1.3.0RC2-5.3-vc9.dll
 ```
 
 Другие примеры можно посмотреть [тут](http://vredniy.ru/2011/08/mongodb-php/)
+
+Установка сервера MongoDB на CentOS 
+==================================
+Это хорошо описана на официальном [сайте](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/)
