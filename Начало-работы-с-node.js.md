@@ -39,7 +39,22 @@ fg %1
 # Нажимаем Ctrl+C
 ```
 
+Чтобы протестировать извне надо открыть порт 
+```
+# Открываем в файрволе порт 8124
+iptables -I INPUT -p tcp --dport 8124 -m state --state NEW -j ACCEPT
+iptables-save > /etc/sysconfig/iptables
+chkconfig iptables on
+```
+
+Кто какие порт слушает
+```
+netstat -anp | grep "LISTEN "
+netstat -tnlp | grep node
+```
+
 
 #### Дальше читаю 
 
 * [Запуск нескольких node.js сайтов на одном сервере](http://habrahabr.ru/post/139433/)
+* [Node.js для начинающих](http://www.nodebeginner.ru/#server-side-javascript)
