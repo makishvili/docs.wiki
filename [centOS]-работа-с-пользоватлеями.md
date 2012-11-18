@@ -30,3 +30,14 @@ yum install finger
 finger nginx
 ```
 
+Добавление пользователя в систему
+```
+sudo adduser \
+    --system \
+    --shell /bin/bash \
+    --gecos 'user for running node.js projects' \
+    --group \
+    --disabled-password \
+    --home /home/node \
+    node
+```
