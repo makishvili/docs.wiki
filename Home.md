@@ -28,6 +28,7 @@
 * [Удалить много файлов (чистить кэш)](https://github.com/rsajob/docs/wiki/Удалить-много-файлов---чистить-кэш)
 * [Mониторинг-системы (CentOS)](https://github.com/rsajob/docs/wiki/Mониторинг-системы)
 * [Дата и время - автообновление](https://github.com/rsajob/docs/wiki/%5BCentOS%5D-Дата-и-время---автообновление)
+* [Работа с пользоватлеями](https://github.com/rsajob/docs/wiki/%5BCentOS%5D-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%BB%D0%B5%D1%8F%D0%BC%D0%B8)
 
 ### MySQL
 * [MySQL Выбор случайных строк в один запрос](https://github.com/rsajob/docs/wiki/MySQL-Выбор-случайных-строк-в-один-запрос)
