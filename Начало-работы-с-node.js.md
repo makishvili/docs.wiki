@@ -6,7 +6,7 @@
 
 Создать файл `example.js` со следующим содержанием
 
-```javascript
+```js
 var http = require('http');
 
 http.createServer(function (request, response) {
