@@ -1,4 +1,5 @@
-Установка MongoDB на CentOS
+
+Установка сервера MongoDB на CentOS
 ============================
 Это хорошо описана на официальном [сайте](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/)
 
