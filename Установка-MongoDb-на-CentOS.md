@@ -1,0 +1,30 @@
+Установка самого сервера mongoDB через YUM описана на официальном [сайте](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/#configure-package-management-system-yum)
+
+Для установки драйвера php можно использовать 
+```
+yum install php-pecl-mongo
+```
+
+Но там может быть не последняя версия. Если хочется поставить последнюю или beta-версию то нудно устанавливать через pecl, но сначала php лучше обновить (у меня без обновления была ошибка phpize, т.к. не был установлен пакет php-devel). Решилось следующим образом:
+```
+yum --enablerepo=remi update php
+yum --enablerepo=remi install php-devel
+```
+
+Затем устанавливаем(обновляем) одной из этих команд:
+```
+pecl install mongo
+pecl install mongo
+
+pecl install mongo-beta
+pecl upgrade mongo-beta
+```
+
+После установки в ручную расширение в `php.ini` не добавляется автоматически. 
+Нужно в ручную:
+```
+# Добавляем файл расширения
+echo extension=mongo.so > /etc/php.d/mongo.ini
+# Перезапускаем php-fpm
+/etc/init.d/php-fpm restart
+```
