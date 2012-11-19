@@ -18,7 +18,7 @@
  * Установка [PHPUnit](https://github.com/rsajob/docs/wiki/Установка-PHPUnit)
  * Установка [xDebug](https://github.com/rsajob/docs/wiki/Установка-xDebug)
  * Установка [Memcached](https://github.com/rsajob/docs/wiki/Memcached-и-PHP-5-для-Windows)
- * Установка [MongoDB](https://github.com/rsajob/docs/wiki/Установка-MongoDB-на-Windows)
+ * Установка MongoDB [на Windows](https://github.com/rsajob/docs/wiki/Установка-MongoDB-на-Windows) и [на CentOS](https://github.com/rsajob/docs/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-MongoDb-%D0%BD%D0%B0-CentOS)
 * [Полезно знать по конфигураии nginx](https://github.com/rsajob/docs/wiki/Полезно-знать-по-конфигураии-nginx)
 
 ### Администрирование
