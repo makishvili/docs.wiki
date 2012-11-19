@@ -36,3 +36,4 @@
 
 ### PHP
 * [Работа с временными зонами в PHP](http://habrahabr.ru/post/19838/)
+* [PhtStorm полезности](https://github.com/rsajob/docs/wiki/PhtStorm-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
