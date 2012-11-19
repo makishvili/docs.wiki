@@ -101,14 +101,23 @@ yum --enablerepo=remi update php
 yum --enablerepo=remi install php-devel
 ```
 
-Затем устанавливаем 
+Затем устанавливаем(обновляем) одной из этих команд:
 ```
 pecl install mongo
-# или
-pecl install mongo-beta
+pecl install mongo
 
+pecl install mongo-beta
+pecl upgrade mongo-beta
+```
+
+После установки в ручную расширение в `php.ini` не добавляется автоматически. 
+Нужно в ручную:
+```
+cd /etc/php.d/
+echo extension=mongo.so > mongo.ini
 # Перезапускаем php
 /etc/init.d/php-fpm restart
 ```
+
 
 
