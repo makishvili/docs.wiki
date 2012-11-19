@@ -113,11 +113,10 @@ pecl upgrade mongo-beta
 После установки в ручную расширение в `php.ini` не добавляется автоматически. 
 Нужно в ручную:
 ```
-cd /etc/php.d/
-echo extension=mongo.so > mongo.ini
-# Перезапускаем php
+# Добавляем файл расширения
+echo extension=mongo.so > /etc/php.d/mongo.ini
+# Перезапускаем php-fpm
 /etc/init.d/php-fpm restart
 ```
-
 
 
