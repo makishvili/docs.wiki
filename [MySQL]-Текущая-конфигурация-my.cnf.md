@@ -20,8 +20,8 @@ innodb_flush_log_at_trx_commit = 2
 
 table_cache = 1024
 thread_cache_size = 64
-query_cache_size = 64
-query_cache_limit = 1024M
+query_cache_size = 512M
+query_cache_limit = 32M 
 max_allowed_packet = 16M
 
 max_connections = 300
@@ -29,4 +29,5 @@ max_connections = 300
 [mysqld_safe]
 log-error=/var/log/mysqld.log
 pid-file=/var/run/mysqld/mysqld.pid
+
 ```
