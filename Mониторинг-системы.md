@@ -1,5 +1,12 @@
 Стасть на хабре [Общий обзор стандартных средств наблюдений за системой](http://habrahabr.ru/post/49204/)
 
+
+Скрипт сбора информации о истеме
+```bash
+wget http://percona.com/get/pt-summary
+bash ./pt-summary > myInfo.txt
+```
+
 Версия OS
 ```
 # Версия релиза OS
