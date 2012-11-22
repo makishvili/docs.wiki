@@ -7,6 +7,6 @@
  innodb_flush_log_at_trx_commit = 1;
 ```
 или можно так, но будет работать только до перезагрузки
-``sql
+```sql
 SET GLOBAL innodb_flush_log_at_trx_commit = 2;
 ```
