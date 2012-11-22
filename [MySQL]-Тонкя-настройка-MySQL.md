@@ -1,19 +1,11 @@
-**Предисловие:** столкнулся с такой проблемой, ставил проект на новый сервер. На новом сервере стоял MySQL 5.5, а на старом 5.1, и заметил что insert в innodb работ на порядок медленнее чем на старом сервера. Старый сервер был помощнее в плане процессоров, возможно с этим связано. В общем начал копать почему так происходит.
-
-**Сразу результат:**
-Надо в /etc/my.cnf в секции [mysqld] выставить следующий параметр и тогда innodb станет быстрым на запись
-```ini
-[mysqld]
- innodb_flush_log_at_trx_commit = 1;
-```
-или можно так, но будет работать только до перезагрузки
-``sql
-SET GLOBAL innodb_flush_log_at_trx_commit = 2;
-```
+Статьи:
+*[Настройка MYSQL под Linux](http://awesome-design.com/stati/mysql/nastrojka-mysql-pod-linux.html) - отличная статья по основам
+* [Что нужно настроить в mySQL сразу после установки](http://habrahabr.ru/post/66684/) - статья на хабре
 
 
+Конфиг лежит по умолчанию тут: `/etc/my.cnf`
 
-Настройки `my.cnf` (из статьи [Что нужно настроить в mySQL сразу после установки](http://habrahabr.ru/post/66684/) )
+Настройки `my.cnf` (из статьи  )
 ```
 [mysqld]
 ; 30-40% от доступной оперативной памяти, если используете только MyISAM, если нет MyISAM то около 16-32 МБ
@@ -62,37 +54,10 @@ service mysql start
 Рестарт сервера
 ```
 /etc/init.d/mysqld restart
-# или
 service mysql restart
-```
-
-Конфиг по умолчанию
-```
-vi /etc/my.cnf
-```
-
-Если появляется ошибка `Too many connections` то надо увеличить 
-```
-vi /etc/my.cnf
-
-max_connections = 300
-thread_cache_size = 301
-```
-Чтобы посмотреть переменные в mysql
-```
-mysql -uroot -p
-
-SHOW VARIABLES LIKE 'max_conn%';
-```
-
-Посмотреть лог:
-```
-grep 'Too many connections' /var/log/mysqld.log | more
 ```
 
 Найти шаблоны конфигураций
 ```
 find . -name 'my*.cnf'
 ```
-
-тонкая настройка [ссылка](http://awesome-design.com/stati/mysql/nastrojka-mysql-pod-linux.html)
