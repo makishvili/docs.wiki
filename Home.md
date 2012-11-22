@@ -34,6 +34,7 @@
 * [Тонкая настройка MySQL](https://github.com/rsajob/docs/wiki/%5BMySQL%5D-%D0%A2%D0%BE%D0%BD%D0%BA%D1%8F-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-MySQL)
  * [Ускоряем insert в innodb](https://github.com/rsajob/docs/wiki/%5BMySQL%5D-innodb_flush_log_at_trx_commit)
  * [Решаем проблему с Too many connections](https://github.com/rsajob/docs/wiki/%5BMySQL%5D-Too-many-connections)
+ * [Текущая конфигурация my.cnf](https://github.com/rsajob/docs/wiki/%5BMySQL%5D-%D0%A2%D0%B5%D0%BA%D1%83%D1%89%D0%B0%D1%8F-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F-my.cnf)
 * [MySQL Выбор случайных строк в один запрос](https://github.com/rsajob/docs/wiki/MySQL-Выбор-случайных-строк-в-один-запрос)
 * [Шпоргалка по MySQL](https://github.com/rsajob/docs/wiki/Шпоргалка-по-MySQL)
 
