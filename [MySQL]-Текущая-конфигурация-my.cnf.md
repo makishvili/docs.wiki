@@ -1,3 +1,4 @@
+```ini
 [mysqld]
 datadir=/var/lib/mysql
 socket=/var/lib/mysql/mysql.sock
@@ -23,6 +24,9 @@ query_cache_size = 64
 query_cache_limit = 1024M
 max_allowed_packet = 16M
 
+max_connections = 300
+
 [mysqld_safe]
 log-error=/var/log/mysqld.log
 pid-file=/var/run/mysqld/mysqld.pid
+```
