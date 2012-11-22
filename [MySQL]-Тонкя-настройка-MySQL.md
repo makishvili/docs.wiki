@@ -1,5 +1,5 @@
 Статьи:
-*[Настройка MYSQL под Linux](http://awesome-design.com/stati/mysql/nastrojka-mysql-pod-linux.html) - отличная статья по основам
+* [Настройка MYSQL под Linux](http://awesome-design.com/stati/mysql/nastrojka-mysql-pod-linux.html) - отличная статья по основам
 * [Что нужно настроить в mySQL сразу после установки](http://habrahabr.ru/post/66684/) - статья на хабре
 
 
