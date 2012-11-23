@@ -45,7 +45,7 @@ max_allowed_packet      = 16M
 После изменения опций `innodb_buffer_pool_size` и `innodb_log_file_size` mysql может не стартануть, поэтому надо сделать:
 ```
 service mysql stop
-rm -f /var/lib/mysql/ib_logfile
+rm -f /var/lib/mysql/ib_logfile*
 service mysql start
 ```
 
