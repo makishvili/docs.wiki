@@ -9,6 +9,6 @@ innodb_log_buffer_size
 `mysqld` может не стартануть, поэтому надо сделать:
 ```bash
 service mysql stop
-rm -f /var/lib/mysql/ib_logfile
+rm -f /var/lib/mysql/ib_logfile*
 service mysql start
 ```
