@@ -1,3 +1,5 @@
+[Шпаргалки по MongoDB](http://habrahabr.ru/post/161985/)
+
 ### Коммандная строка:
 
 Запуска mongodb shell
@@ -11,6 +13,5 @@ show dbs
 use db_name
 show collections
 ```
-
 
 
