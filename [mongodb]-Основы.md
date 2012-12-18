@@ -1,4 +1,3 @@
-
 ### Коммандная строка:
 
 Запуска mongodb shell
@@ -6,10 +5,12 @@
 ./mongo
 ```
 
+Просмотр баз:
 ```
 show dbs 
 use db_name
 show collections
+```
 
 
 
