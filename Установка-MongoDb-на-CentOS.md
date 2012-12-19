@@ -1,5 +1,36 @@
 Установка самого сервера mongoDB через YUM описана на официальном [сайте](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/#configure-package-management-system-yum)
 
+```
+vi /etc/yum.repos.d/10gen.repo
+```
+
+```
+[10gen]
+name=10gen Repository
+baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/x86_64
+gpgcheck=0
+enabled=1
+```
+```
+yum install mongo-10gen mongo-10gen-server
+```
+
+Запуск (долгий):
+```
+service mongod start
+```
+Доп. комманды (если понадобятся)
+```
+chkconfig mongod on
+service mongod stop
+service mongod restart
+```
+
+Если при старте упадёт и не будет запускаться то надо сделать
+```
+rm /var/lib/mongo/mongod.lock
+```
+
 Для установки драйвера php можно использовать 
 ```
 yum install php-pecl-mongo
