@@ -31,7 +31,7 @@ service mongod restart
 rm /var/lib/mongo/mongod.lock
 ```
 
-Для установки драйвера php можно использовать 
+### Установка драйвера php
 ```
 yum install php-pecl-mongo
 ```
