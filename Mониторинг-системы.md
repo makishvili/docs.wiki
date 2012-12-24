@@ -101,3 +101,8 @@ ip a
 /sbin/shutdown -h now
 /sbin/shutdown -r now
 ```
+
+Следить за логами
+```
+tail -f /var/log/php-fpm/error.log
+```
