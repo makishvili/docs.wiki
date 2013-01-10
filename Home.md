@@ -24,6 +24,7 @@
  * Установка [Memcached](https://github.com/rsajob/docs/wiki/Memcached-и-PHP-5-для-Windows)
  * Установка MongoDB [на Windows](https://github.com/rsajob/docs/wiki/Установка-MongoDB-на-Windows) и [на CentOS](https://github.com/rsajob/docs/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-MongoDb-%D0%BD%D0%B0-CentOS), а также [Полезное про MongoDB](https://github.com/rsajob/docs/wiki/%D0%9F%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B5-%D0%BF%D1%80%D0%BE-MongoDB)
 * [Полезно знать по конфигураии nginx](https://github.com/rsajob/docs/wiki/Полезно-знать-по-конфигураии-nginx)
+* [Раздача файлов в Nginx используя X Accel Redirect](https://github.com/rsajob/docs/wiki/%5Bnginx%5D-Раздача-файлов-в-Nginx-используя-X-Accel-Redirect)
 
 ### Администрирование
 * [Настройка Mysql](https://github.com/rsajob/docs/wiki/Настройка-Mysql)
