@@ -80,6 +80,17 @@ git branch -M new_name (-M позволяет проигнорировать, ч
 git branch -m current_name new_name
 ```
 
+Ситуация немного усложняется в случае если вы уже запушили ветку на удаленный сервер, переименовываем ее так:
+```
+git checkout -b <new-branch-name>
+git push origin <new-branch-name>
+git push origin :<old-branch-name>
+```
+* создаем новую ветку
+* пушим ее на удаленный сервер
+* удаляем старую ветку
+
+
 ## Работа с индексом
 ##### Добавить всё в индекс
 ```
