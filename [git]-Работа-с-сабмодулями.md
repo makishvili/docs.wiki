@@ -41,3 +41,5 @@ git config submodule.lib/limb.url git://github.com/rsajob/limb.git
 ```
 git submodule sync
 ```
+
+Про некоторые грабли в сабмодулях хорошо описано тут: http://alexanius-blog.blogspot.ru/2012/04/git-submodule.html
