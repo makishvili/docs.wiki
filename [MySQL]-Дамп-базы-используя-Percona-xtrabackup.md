@@ -53,7 +53,7 @@ mv /tmp/waptut_move/2013-04-26_14-31-07/waptut /var/lib/mysql
 # Вариант 2: при помощи innobackupex --copy-back /path/to/BACKUP-DIR (я его не пробовал)
 innobackupex --copy-back /tmp/waptut_move/2013-04-26_14-31-07/
 
-# Обязательно восстанавливаем праваправа
+# Обязательно восстанавливаем права
 chown -R mysql.mysql /var/lib/mysql
 
 # Запускаем mysql
