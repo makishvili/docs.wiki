@@ -43,7 +43,7 @@
  * [Изменение innodb_log_file_size](https://github.com/rsajob/docs/wiki/%5BMySQL%5D-%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-innodb_log_file_size)
 * [MySQL Выбор случайных строк в один запрос](https://github.com/rsajob/docs/wiki/MySQL-Выбор-случайных-строк-в-один-запрос)
 * [Шпоргалка по MySQL](https://github.com/rsajob/docs/wiki/Шпоргалка-по-MySQL)
-* (Дамп базы используя Percona xtrabackup)(https://github.com/rsajob/docs/wiki/%5BMySQL%5D-Дамп-базы-используя-Percona-xtrabackup)
+* [Дамп базы используя Percona xtrabackup](https://github.com/rsajob/docs/wiki/%5BMySQL%5D-Дамп-базы-используя-Percona-xtrabackup)
 
 ### PHP
 * [Работа с временными зонами в PHP](http://habrahabr.ru/post/19838/)
