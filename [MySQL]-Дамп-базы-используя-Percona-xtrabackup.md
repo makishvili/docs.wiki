@@ -24,7 +24,7 @@ mkdir /tmp/waptut_move/
 cd /tmp/waptut_move/
 
 # Делаем дамп
-innobackupex --user=root --password=FunyajBeg --databases "waptut" /tmp/waptut_move
+innobackupex --user=root --password=dbpass --databases "waptut" /tmp/waptut_move
 
 # Восстановлнеи:
 # В указанной папке создасться подпака вида 2013-04-26_14-31-07
