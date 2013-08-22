@@ -121,7 +121,6 @@ server
 {
 	server_name other.biz;
 
-	access_log	off;
 	error_log	off;
 
 	location / 
