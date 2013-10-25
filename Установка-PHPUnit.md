@@ -5,7 +5,8 @@ pear update-channels
 pear upgrade pear
 pear channel-discover pear.phpunit.de
 pear channel-discover components.ez.no
-pear channel-discover pear.symfony-project.com
+pear channel-discover pear.symfony.com
+pear install pear.symfony.com/Yaml
 ```
 
 Подсказка: 
@@ -17,6 +18,8 @@ pear channel-discover pear.symfony-project.com
 то запустить комманду от имени администратора
 ```
 pear install phpunit/PHPUnit
+или
+pear install --alldeps pear.phpunit.de/PHPUnit
 ```
 
-Должна установится PHPUnit версия `3.6.10` или выше. Версии PHPUnit 1 и 2 не катят, они хотят ставится до обновления pear (pear upgrade pear). 
+Должна установится PHPUnit версия `3.7.*` или выше. Версии PHPUnit 1 и 2 не катят, они хотят ставится до обновления pear (pear upgrade pear). 
