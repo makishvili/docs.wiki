@@ -12,3 +12,9 @@ adb uninstall myapp.apk
 adb pull /sdcard/download download
 
 ```
+
+Можно посылать интенты через adb
+```
+adb shell 
+am broadcast -a com.android.vending.INSTALL_REFERRER -n <your.package>/.<path.up.until.your.BroadcastReceiver> --es "referrer" "utm_source=test_source&utm_medium=test_medium&utm_term=test_term&utm_content=test_content&utm_campaign=test_name
+```
