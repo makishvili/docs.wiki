@@ -11,53 +11,15 @@ mkdir db
 Пробуем запустить через cmd:
 ```
 cd D:\Work\tools\mongodb
-bin\mongod.exe —dbpath=D:\Work\tools\mongodb\db\
+bin\mongod.exe -—dbpath=D:\Work\tools\mongodb\db\
 ```
 
 Запуск сервера MogoDB как сервис Windows
 -----------------------
-Для этого нам понадобится обёртка winsw, она позволяет запускать любое консольное приложение Windows как сервис.
-[Официальный сайт winsw](http://kenai.com/projects/winsw/pages/Home)
-
-Создаём папку 
+Стандартный сервис:
 ```
-mkdir D:\Work\tools\mongodb\mongo_service
-cd D:\Work\tools\mongodb\mongo_service
+bin\mongod.exe --dbpath=D:\Work\tools\mongodb\db\ --install --logpath=D:\Work\tools\mongodb\log\mongo.log
 ```
-
-Скачиваеь `winsw-1.9-bin.exe` с официального сайта либо по прямой [ссылке](https://raw.github.com/rsajob/docs/master/tools/winsw/winsw-1.9-bin.exe). Перемиеновываем `winsw-1.9-bin.exe` в `mongo_service.exe` и ложим его созданную папку `D:\Work\tools\mongodb\mongo_service\mongo_service.exe`
-
-В этой же папке создаём файл `mongo_service.xml` со следующим содержанием
-```xml
-<service>
-  <id>mogodb</id>
-  <name>MongoDB</name>
-  <description>MongoDB Server</description>
-  <executable>D:\Work\tools\mongodb\bin\mongod.exe</executable>
-  <logpath>D:\Work\tools\mongodb\mongo_service\</logpath>
-  <logmode>roll</logmode>
-  <depend></depend>
-  <arguments>-dbpath=D:\Work\tools\mongodb\db\ --rest</arguments>
-</service>
-```
-
-Под админом вызываем:
-```
-mongo_service.exe install
-mongo_service.exe start
-```
-
-В случае если сервис не стартанул смотрим ошибки в логе `D:\Work\tools\mongodb\mongo_service\`
-
-Другие комманды работы с winsw:
-```
-To install a service, run myapp.exe install
-To start a service, run myapp.exe start
-To stop a service, run myapp.exe stop
-To restart a service, run myapp.exe restart
-To uninstall a service, run myapp.exe uninstall
-```
-Доп инфа [тут] (http://kenai.com/projects/winsw/pages/Home)
 
 Установка расширения php_mongo
 ------------------------
