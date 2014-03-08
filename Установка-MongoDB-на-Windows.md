@@ -16,9 +16,22 @@ bin\mongod.exe -—dbpath=D:\Work\tools\mongodb\db\
 
 Запуск сервера MogoDB как сервис Windows
 -----------------------
-Стандартный сервис:
 ```
 bin\mongod.exe --dbpath=D:\Work\tools\mongodb\db\ --install --logpath=D:\Work\tools\mongodb\log\mongo.log
+net start MongoDB
+```
+Команды управления сервисом:
+```
+Windows Service Control Manager options:
+  --install                install Windows service
+  --remove                 remove Windows service
+  --reinstall              reinstall Windows service (equivalent to --remove 
+                           followed by --install)
+  --serviceName arg        Windows service name
+  --serviceDisplayName arg Windows service display name
+  --serviceDescription arg Windows service description
+  --serviceUser arg        account for service execution
+  --servicePassword arg    password used to authenticate serviceUser
 ```
 
 Установка расширения php_mongo
