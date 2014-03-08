@@ -17,7 +17,7 @@ bin\mongod.exe -—dbpath=D:\Work\tools\mongodb\db\
 Запуск сервера MogoDB как сервис Windows
 -----------------------
 ```
-bin\mongod.exe --dbpath=D:\Work\tools\mongodb\db\ --install --logpath=D:\Work\tools\mongodb\log\mongo.log
+bin\mongod.exe --dbpath=D:\Work\tools\mongodb\db\ --install --logpath=D:\Work\tools\mongodb\log\mongo.log --smallfiles
 net start MongoDB
 ```
 Команды управления сервисом:
