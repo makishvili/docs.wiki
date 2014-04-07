@@ -4,7 +4,7 @@
 
 Установка через `yum` описана в [официальной документации](http://www.percona.com/doc/percona-xtrabackup/2.1/installation/yum_repo.html)
 
-```
+```bash
 # Добавляем репозиторий:
 rpm -Uhv http://www.percona.com/downloads/percona-release/percona-release-0.0-1.x86_64.rpm
 
