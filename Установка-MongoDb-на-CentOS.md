@@ -31,7 +31,7 @@ service mongod restart
 rm /var/lib/mongo/mongod.lock
 ```
 
-Если в лог (`/var/log/mongodb/mongodb.log`) пишет чтото типа mongod: symbol lookup error то нужно
+Если в лог (`/var/log/mongodb/mongodb.log`) пишет чтото типа `mongod: symbol lookup error` то нужно
 обновить `pcre`:
 
 ```
