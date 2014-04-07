@@ -4,6 +4,16 @@
 
 Установка через `yum` описана в [официальной документации](http://www.percona.com/doc/percona-xtrabackup/2.1/installation/yum_repo.html)
 
+```
+# Добавляем репозиторий:
+rpm -Uhv http://www.percona.com/downloads/percona-release/percona-release-0.0-1.x86_64.rpm
+
+# Устанавливаем:
+yum install percona-xtrabackup.x86_64
+
+```
+
+
 ### Создание дампов 
 
 Есть [статья на русском как что делать](http://avz.org.ua/wp/2011/06/30/percona-xtrabackup/)
