@@ -135,4 +135,12 @@ git remote rename origin neworigin
 ```
 git remote rm origin
 ```
+### Перенос репозитория с одного сервера на другой
 
+Просто копируем как либо сам со старого сервера на новый.
+Затем во всех рабочих копиях нужно сделать
+```
+git remote set-url origin git://new.url.here
+```
+
+Либо можно в `.git/config` заменить url на нужный
