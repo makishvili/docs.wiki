@@ -1,4 +1,3 @@
-## Генерация classes.dex из JAR Файлов
 ```
 dx --dex --output="classes.dex" "C:\Path\To\Library1.jar" "C:\Path\To\Library2.jar"
 ```
