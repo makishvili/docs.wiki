@@ -3,7 +3,7 @@
 ### Android
 * [Упровеление проектом из коммандной строки](https://github.com/rsajob/docs/wiki/Упровеление-проектом-из-коммандной-строки)
 * [Работа с adb установка и удаление приложений](https://github.com/rsajob/docs/wiki/Работа-с-adb-установка-и-удаление-приложений)
-* [Генерация classes.dex из jar](https://github.com/rsajob/docs/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-classes.dex-%D0%B8%D0%B7-JAR-%D0%A4%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2)
+* [Генерация classes.dex из JAR Файлов](https://github.com/rsajob/docs/wiki/%5BAndroid%5D-%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-classes.dex-%D0%B8%D0%B7-JAR-%D0%A4%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2)
 
 ### Git
 * [Работа с ветками](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Работа-с-ветками)
