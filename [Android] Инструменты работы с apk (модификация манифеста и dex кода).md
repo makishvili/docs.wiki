@@ -30,6 +30,6 @@ A pure java apk parser, to read encoded xml file and get apk infos.
 ## Модификация dex-кода на лету
 [Ветка на stackoverflow.com - Ветка на stackoverflow.com](http://stackoverflow.com/questions/12984473/automatic-transformation-of-androids-dex-code)
 
+* [smali/baksmali](https://code.google.com/p/smali/)
 * [Dalvik-Baksmali](https://github.com/tylertreat/Dalvik-Baksmali) Android library for disassembling DEX files using baksmali.
-
 
