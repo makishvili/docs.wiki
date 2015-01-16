@@ -37,3 +37,4 @@ A pure java apk parser, to read encoded xml file and get apk infos.
 * [Блог Виктора Деревянко](http://derevyanko.blogspot.ru/2010/10/android.html)
 * [Сбор статистики в приложении на Android (Деревянко)](http://derevyanko.blogspot.ru/2011/07/android.html)
 * [Android Binary XML Spec](https://justanapplication.wordpress.com/category/android/android-binary-xml/)
+* [apk-extractor Android Application (.apk) file extractor and Parser for Android Binary XML](http://code.google.com/p/apk-extractor/)
