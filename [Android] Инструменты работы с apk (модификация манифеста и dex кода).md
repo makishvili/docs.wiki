@@ -35,3 +35,4 @@ A pure java apk parser, to read encoded xml file and get apk infos.
 * [apk-parser](https://github.com/xiaxiaocao/apk-parser)
 * поиск в Google по запросу [AndroidXMLDecompress](https://www.google.ru/search?client=opera&q=AndroidXMLDecompress&oe=utf-8&channel=suggest&gws_rd=ssl&hl=ru&sa=X&&as_q&nfpr=1&spell)
 * [Блог Виктора Деревянко](http://derevyanko.blogspot.ru/2010/10/android.html)
+* [Сбор статистики в приложении на Android (Деревянко)](http://derevyanko.blogspot.ru/2011/07/android.html)
