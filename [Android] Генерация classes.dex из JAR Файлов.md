@@ -9,3 +9,5 @@ dx --dex --output="classes.dex" "C:\Path\To\Library1.jar" "C:\Path\To\Library2.j
 
 Посмотреть AndroidManifest.xml: 
 `aapt dump xmltree SpareParts.apk AndroidManifest.xml`
+
+[Ветка на stackoverflow.com - How to parse the AndroidManifest.xml file inside an .apk package](http://stackoverflow.com/questions/2097813/how-to-parse-the-androidmanifest-xml-file-inside-an-apk-package)
