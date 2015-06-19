@@ -47,6 +47,7 @@
 * [MySQL Выбор случайных строк в один запрос](https://github.com/rsajob/docs/wiki/MySQL-Выбор-случайных-строк-в-один-запрос)
 * [Шпоргалка по MySQL](https://github.com/rsajob/docs/wiki/Шпоргалка-по-MySQL)
 * [Дамп базы используя Percona xtrabackup](https://github.com/rsajob/docs/wiki/%5BMySQL%5D-Дамп-базы-используя-Percona-xtrabackup)
+* [Восстановление root-пароля MySQL](https://github.com/rsajob/docs/wiki/Восстановление-root-пароля-MySQL)
 
 ### PHP
 * [Работа с временными зонами в PHP](http://habrahabr.ru/post/19838/)
