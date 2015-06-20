@@ -12,7 +12,7 @@
 * [Коммиты](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Коммиты)
 * [Остальное](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Остальное)
 * [Ссылки на документацию](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Ссылки-на-документацию)
-
+* [Установка последний версии Git на CentOs](https://github.com/rsajob/docs/wiki/Установка-последний-версии-Git-на-CentOs)
 ### Вопрос-ответ Windows
 * [Как удалать сервис в Windows?](https://github.com/rsajob/docs/wiki/Как-удалать-сервис-в-Windows%3F)
 * [Работа с макросами в Far](https://github.com/rsajob/docs/wiki/%5BFar%5D-Работа-с-макросами)
