@@ -32,14 +32,16 @@ git submodule update --init
 Если выдаёт ошибку Clone of 'git@github.com:rsajob/limb.git' into submodule path 'lib/limb' failed
 то надо в модулях поменять ссылки на Read-only версию. 
 
-Изменить ссылку на имеющийся сабмодуль можно либо вручную в файле `.gitmodules`, либо ломмандой 
+Изменить ссылку на имеющийся сабмодуль можно либо вручную в файле `.gitmodules`, либо так:
 ```
 git config submodule.lib/limb.url git://github.com/rsajob/limb.git
 ```
 
-Но затем для синхронизации данных в файле `.gitmodules` с git нужно выполнить комманду (её нужно выполять также и на других перпзиториях после `git pull`):
+Но затем для синхронизации данных в файле `.gitmodules` с git нужно выполнить команду (её нужно выполнять также и на других репозиториях после `git pull`):
 ```
 git submodule sync
 ```
+ПРИМЕЧАНИЕ!!! на git 1.7 `git submodule sync` не работает почемуто. На git 1.8+ работает.
+
 
 Про некоторые грабли в сабмодулях хорошо описано тут: http://alexanius-blog.blogspot.ru/2012/04/git-submodule.html
