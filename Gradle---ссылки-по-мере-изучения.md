@@ -2,5 +2,5 @@
 
 Т.к. файлы gradlew и gradlew.bat расположены в корневой папке проекта, запускать сборку приходится используя "../gradlew". Либо можно использовать [специальные скрипты](http://forums.gradle.org/gradle/topics/gradlew_scripts_in_gradle_bin_to_find_gradlew_scripts_upwards_within_project_space) (необходимо положить в папку прописанную в PATH) 
 
-
+* Статья [Подробно о задачах Gradle](https://sohabr.net/post/167227/) - немного сложноватая
 
