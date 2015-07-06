@@ -9,6 +9,7 @@
 ### Git
 * [Работа с ветками](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Работа-с-ветками)
 * [Git stash](https://github.com/rsajob/docs/wiki/Git-stash)
+* [Git rebase](https://github.com/rsajob/docs/wiki/Git-rebase)
 * [Работа с сабмодулями](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Работа-с-сабмодулями)
 * [Работа с удалёнными репозиоториями](https://github.com/rsajob/docs/wiki/Работа-с-удалёнными-репозиоториями)
 * [Коммиты](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Коммиты)
