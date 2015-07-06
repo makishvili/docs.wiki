@@ -13,7 +13,7 @@
 * [Работа с сабмодулями](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Работа-с-сабмодулями)
 * [Работа с удалёнными репозиоториями](https://github.com/rsajob/docs/wiki/Работа-с-удалёнными-репозиоториями)
 * [Коммиты](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Коммиты)
-* [Ссылки на документацию](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Ссылки-на-документацию)
+* [Полезные ссылки по Git](https://github.com/rsajob/docs/wiki/%5Bgit%5D-Полезные-ссылки-по-Git)
 * [Установка последний версии Git на CentOs](https://github.com/rsajob/docs/wiki/Установка-последний-версии-Git-на-CentOs)
 
 ### Вопрос-ответ Windows
