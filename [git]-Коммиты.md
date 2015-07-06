@@ -1,3 +1,5 @@
+Взять из статьи [Редактирование истории в git](http://www.opennet.ru/base/dev/git_edit_history.txt.html)
+
 ## Перенос отдельного коммита из другой ветки (cherry-pick)
 
 Если в eterhack внесено изменение, которое нужно перенести в master: 
