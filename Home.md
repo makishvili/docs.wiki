@@ -45,6 +45,7 @@
 * [Дата и время - автообновление](https://github.com/rsajob/docs/wiki/%5BCentOS%5D-Дата-и-время---автообновление)
 * [Работа с пользоватлеями](https://github.com/rsajob/docs/wiki/%5BCentOS%5D-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%BB%D0%B5%D1%8F%D0%BC%D0%B8)
 * [Шпаргалка по работе в Vim](https://github.com/rsajob/docs/wiki/Шпаргалка-по-работе-в-Vim)
+* [SSH тунель к удалённому серверу (проброс портов к базе mongodb)](https://github.com/rsajob/docs/wiki/SSH-тунель-к-удалённому-серверу-(проброс-портов-к-базе-mongodb))
 
 ### MySQL
 * [Тонкая настройка MySQL](https://github.com/rsajob/docs/wiki/%5BMySQL%5D-%D0%A2%D0%BE%D0%BD%D0%BA%D1%8F-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-MySQL)
