@@ -15,3 +15,10 @@ db.collection.aggregate([
     { $sort : { count: -1 }}
 ])
 ```
+
+### Distincn и количество
+
+```
+db.log.distinct("device.id")
+db.log.distinct("device.id").length
+```
