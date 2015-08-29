@@ -5,6 +5,7 @@ db.mycollection.find({
 })
 ```
 ### Преобразование даты в строку при агрегировании
+[$dateToString aggregation operator](http://docs.mongodb.org/manual/reference/operator/aggregation/dateToString/#exp._S_dateToString)
 ```
 db.collection.aggregate([
     { $group: {
@@ -14,4 +15,3 @@ db.collection.aggregate([
     { $sort : { count: -1 }}
 ])
 ```
-[$dateToString aggregation operator](http://docs.mongodb.org/manual/reference/operator/aggregation/dateToString/#exp._S_dateToString)
