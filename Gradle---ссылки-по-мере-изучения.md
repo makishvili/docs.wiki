@@ -13,3 +13,6 @@
 
 * Статья [Подробно о задачах Gradle](https://sohabr.net/post/167227/) - немного сложноватая
 
+
+По поводу разных BuildConfig [тут](http://stackoverflow.com/questions/20176284/buildconfig-debug-always-false-when-building-library-projects-with-gradle)
+
