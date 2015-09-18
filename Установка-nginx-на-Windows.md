@@ -6,7 +6,7 @@
 Запуск как сервис
 =====================
 Для этого нам понадобится обёртка winsw, она позволяет запускать любое консольное приложение Windows как сервис.
-[Официальный сайт winsw](http://kenai.com/projects/winsw/pages/Home)
+[Официальный сайт winsw](http://kenai.com/projects/winsw/pages/Home), [GitHub](https://github.com/kohsuke/winsw/), [Download](http://repo.jenkins-ci.org/releases/com/sun/winsw/winsw/)
 
 Создаём папку 
 ```
