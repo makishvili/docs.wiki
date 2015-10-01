@@ -1,4 +1,19 @@
 Отличная статья на хабре [Шпаргалка по mongodb: e-commerce, миграция, часто применяемые операции и немного о транзакциях](http://habrahabr.ru/post/259219/)
+[Шпаргалки по MongoDB](http://habrahabr.ru/post/161985/)
+
+### Коммандная строка:
+
+Запуска mongodb shell
+```bash
+./mongo
+```
+
+Просмотр баз:
+```
+show dbs 
+use db_name
+show collections
+```
 
 ### Сравнение с датой 
 ```
