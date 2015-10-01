@@ -2,16 +2,21 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="16cd3d53-af64-4276-85d9-9db53005cb02" name="Default" comment="">
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.gitignore" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/.name" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/docs.wiki.iml" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/misc.xml" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/modules.xml" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/vcs.xml" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/Front-end-сборка---Grunt,-Bower,-Npm.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/Gradle---ссылки-по-мере-изучения.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/Memcached-и-PHP-5-для-Windows.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/PhtStorm-полезности.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/[Far]-Работа-с-макросами.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/Как-удалать-сервис-в-Windows?.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/Установка-PEAR.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/Установка-PHP-5-на-Windows.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/Установка-PHPUnit.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/Установка-xDebug.md" afterPath="" />
+      <change type="DELETED" beforePath="$PROJECT_DIR$/Установка-последний-версии-Git-на-CentOs.md" afterPath="" />
+      <change type="MOVED" beforePath="$PROJECT_DIR$/Работа-с-удалёнными-репозиоториями.md" afterPath="$PROJECT_DIR$/Работа-с-удалёнными-репозиториями.md" />
+      <change type="MOVED" beforePath="$PROJECT_DIR$/Упровеление-проектом-из-коммандной-строки.md" afterPath="$PROJECT_DIR$/Управление-проектом-из-командной-строки.md" />
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Home.md" afterPath="$PROJECT_DIR$/Home.md" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
     </list>
     <ignored path="docs.wiki.iws" />
     <ignored path=".idea/workspace.xml" />
@@ -32,21 +37,11 @@
   </component>
   <component name="FileEditorManager">
     <leaf>
-      <file leaf-file-name="Home.md" pinned="false" current-in-tab="false">
+      <file leaf-file-name="Home.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/Home.md">
           <provider editor-type-id="MarkdownPreviewEditor">
             <state />
           </provider>
-          <provider selected="true" editor-type-id="text-editor">
-            <state vertical-scroll-proportion="-27.24074">
-              <caret line="74" column="62" selection-start-line="74" selection-start-column="62" selection-end-line="74" selection-end-column="62" />
-              <folding />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name=".gitignore" pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/.gitignore">
           <provider selected="true" editor-type-id="text-editor">
             <state vertical-scroll-proportion="0.0">
               <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
@@ -63,8 +58,8 @@
   <component name="IdeDocumentHistory">
     <option name="CHANGED_PATHS">
       <list>
-        <option value="$PROJECT_DIR$/Home.md" />
         <option value="$PROJECT_DIR$/.gitignore" />
+        <option value="$PROJECT_DIR$/Home.md" />
       </list>
     </option>
   </component>
@@ -207,18 +202,40 @@
     <watches-manager />
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/Home.md">
+    <entry file="file://$PROJECT_DIR$/Шпаргалка-по-работе-в-Vim.md">
       <provider editor-type-id="MarkdownPreviewEditor">
         <state />
       </provider>
       <provider selected="true" editor-type-id="text-editor">
-        <state vertical-scroll-proportion="-27.24074">
-          <caret line="74" column="62" selection-start-line="74" selection-start-column="62" selection-end-line="74" selection-end-column="62" />
+        <state vertical-scroll-proportion="-0.93700784">
+          <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
           <folding />
         </state>
       </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/.gitignore">
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.0">
+          <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/[cron]-Работа-с-Cron.md">
+      <provider editor-type-id="MarkdownPreviewEditor">
+        <state />
+      </provider>
+      <provider selected="true" editor-type-id="text-editor">
+        <state vertical-scroll-proportion="0.0">
+          <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/Home.md">
+      <provider editor-type-id="MarkdownPreviewEditor">
+        <state />
+      </provider>
       <provider selected="true" editor-type-id="text-editor">
         <state vertical-scroll-proportion="0.0">
           <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
